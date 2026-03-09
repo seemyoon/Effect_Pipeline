@@ -1,0 +1,7 @@
+httpx
+PyJWT
+python-dotenv
+langchain
+langchain-google-vertexai
+langchain-core
+langgraph

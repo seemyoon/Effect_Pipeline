@@ -1,0 +1,14 @@
+[project]
+name = "sys-prompt-engineering-template"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=1.64.0",
+    "langchain>=1.2.10",
+    "langchain-openai>=1.1.10",
+    "opencv-python>=4.13.0.92",
+    "pyjwt>=2.11.0",
+]
