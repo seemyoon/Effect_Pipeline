@@ -6,9 +6,14 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "dotenv>=0.9.9",
+    "elevenlabs>=2.38.1",
     "google-genai>=1.64.0",
     "langchain>=1.2.10",
+    "langchain-google-genai>=4.2.1",
+    "langchain-google-vertexai>=3.2.2",
     "langchain-openai>=1.1.10",
+    "langgraph>=1.0.9",
     "opencv-python>=4.13.0.92",
     "pyjwt>=2.11.0",
+    "streamlit>=1.55.0",
 ]

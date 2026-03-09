@@ -10,5 +10,10 @@ wheels/
 .venv
 /.env
 /approaches/
-/images/
+/images_ref/
 /output/
+/service-account-key.json
+/uv.lock
+/.python-version
+/video_ref/
+/analyze_by_frame_using_gpt.py

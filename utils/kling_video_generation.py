@@ -118,17 +118,19 @@ class KlingVideoGeneration:
             "duration": params.duration or "10",
             "image": params.image,
             "prompt": params.prompt,
+            "cfg_scale": params.cfg_scale,
         }
 
         if params.image_tail:
             body["image_tail"] = params.image_tail
             print("image_tail detected — using start/end frame mode")
-        
+
         if params.model_name == KlingModels.KLING_V2_6 and params.sound == "on":
             body["sound"] = "on"
             print("sound enabled for V2.6")
         else:
             body["sound"] = "off"
+
 
         response = self.client.post("/v1/videos/image2video", json=body)
         data = response.json()
